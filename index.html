@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shubhankar Lokhande | Java Full-Stack Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">SL<span class="dot">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#documents">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="Shubhankar_Lokhande_Software_Developer_Resume.pdf" download class="btn-nav">Resume ↓</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="hero-tag animate-in delay-1">Java Full-Stack Developer</p>
+        <h1 class="hero-name animate-in delay-2">Shubhankar<br><span class="outline-text">Lokhande</span></h1>
+        <p class="hero-bio animate-in delay-3">
+          Computer Engineering graduate with hands-on training from QSpiders. 
+          I build backend-driven applications with Java, Spring Boot & REST APIs — 
+          and I've published AI research in JETIR.
+        </p>
+        <div class="hero-cta animate-in delay-4">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo animate-in delay-2">
+        <div class="photo-frame">
+          <!-- Replace src with your actual photo -->
+          <img src="photo.jpg" alt="Shubhankar Lokhande" onerror="this.parentElement.classList.add('no-photo')">
+          <div class="photo-placeholder-label">Your Photo Here</div>
+        </div>
+        <div class="photo-badge">
+          <span class="badge-dot"></span>
+          Open to Work
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats animate-in delay-5">
+      <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Projects Built</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">1</span><span class="stat-label">JETIR Publication</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">B.Tech</span><span class="stat-label">Computer Eng.</span></div>
+    </div>
+  </section>
+
+  <!-- RESUME VIEWER -->
+  <section class="section resume-section" id="resume">
+    <div class="section-header">
+      <p class="section-tag">View & Download</p>
+      <h2>My <span class="accent">Resume</span></h2>
+    </div>
+    <div class="resume-viewer-wrap animate-card">
+      <div class="resume-toolbar">
+        <span class="resume-label">📄 Shubhankar_Lokhande_Resume.pdf</span>
+        <a href="Shubhankar_Lokhande_Software_Developer_Resume.pdf" download class="doc-btn doc-btn-dl">↓ Download PDF</a>
+      </div>
+      <embed
+        src="Shubhankar_Lokhande_Software_Developer_Resume.pdf"
+        type="application/pdf"
+        class="resume-embed"
+        id="resumeEmbed"
+      />
+      <!-- Fallback if browser can't embed PDF -->
+      <div class="resume-fallback" id="resumeFallback" style="display:none;">
+        <p>Your browser can't display PDFs inline.</p>
+        <a href="Shubhankar_Lokhande_Software_Developer_Resume.pdf" target="_blank" class="btn-primary">Open Resume in New Tab</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-header">
+      <p class="section-tag">What I Work With</p>
+      <h2>Skills & <span class="accent">Tools</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card animate-card">
+        <div class="skill-icon">☕</div>
+        <h3>Backend</h3>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">Hibernate</span>
+          <span class="tag">JPA</span>
+          <span class="tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-card animate-card">
+        <div class="skill-icon">🌐</div>
+        <h3>Frontend</h3>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card animate-card">
+        <div class="skill-icon">🗄️</div>
+        <h3>Databases</h3>
+        <div class="tags">
+          <span class="tag">MySQL</span>
+          <span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-card animate-card">
+        <div class="skill-icon">🛠️</div>
+        <h3>Tools</h3>
+        <div class="tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Eclipse</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-dark" id="projects">
+    <div class="section-header">
+      <p class="section-tag">What I've Built</p>
+      <h2>Featured <span class="accent">Projects</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card animate-card">
+        <div class="project-num">01</div>
+        <div class="project-img-wrap">
+          <!-- Replace with actual screenshot -->
+          <img src="project1.jpg" alt="Doctor Appointment System" onerror="this.style.display='none'">
+          <div class="project-img-placeholder">🏥</div>
+        </div>
+        <div class="project-content">
+          <h3>Secure Hospital Management & Appointment System</h3>
+          <p>A full-featured hospital management platform with secure user authentication, appointment booking, and data handling for patients and doctors.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">PHP</span>
+            <span class="tag tag-sm">HTML/CSS</span>
+            <span class="tag tag-sm">JavaScript</span>
+            <span class="tag tag-sm">MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shubhankarlokhande" target="_blank" class="link-icon">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card animate-card">
+        <div class="project-num">02</div>
+        <div class="project-img-wrap">
+          <img src="project2.jpg" alt="WorkNest" onerror="this.style.display='none'">
+          <div class="project-img-placeholder">💼</div>
+        </div>
+        <div class="project-content">
+          <h3>WorkNest – Employee Management System</h3>
+          <p>CRUD-based employee management REST API built with Spring Boot, JPA and MySQL. Clean architecture with full create, read, update, delete operations.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Spring Boot</span>
+            <span class="tag tag-sm">JPA</span>
+            <span class="tag tag-sm">MySQL</span>
+            <span class="tag tag-sm">REST APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shubhankarlokhande" target="_blank" class="link-icon">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card animate-card">
+        <div class="project-num">03</div>
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder">🤝</div>
+        </div>
+        <div class="project-content">
+          <h3>DrTalk – Final Year Project</h3>
+          <p>Led a 4-member team as Team Lead to design and build DrTalk, managing coordination, timelines, and front-end development for the capstone project.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Team Lead</span>
+            <span class="tag tag-sm">Frontend</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shubhankarlokhande" target="_blank" class="link-icon">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="section-header">
+      <p class="section-tag">Milestones</p>
+      <h2>Achievements & <span class="accent">Recognition</span></h2>
+    </div>
+    <div class="achievements-list">
+      <div class="achievement-item animate-card">
+        <div class="ach-icon">📄</div>
+        <div class="ach-content">
+          <h3>Published Research Author – JETIR</h3>
+          <p>Authored and published a research paper on <em>AI-based fraud detection and security in doctor appointment systems</em>. Published April 2025.</p>
+        </div>
+        <span class="ach-year">2025</span>
+      </div>
+      <div class="achievement-item animate-card">
+        <div class="ach-icon">🤖</div>
+        <div class="ach-content">
+          <h3>Generative AI Certification – Simplilearn × Google Cloud</h3>
+          <p>Completed course covering Generative AI fundamentals, LLMs, and practical AI applications. Certificate Code: 10069405.</p>
+        </div>
+        <span class="ach-year">2026</span>
+      </div>
+      <div class="achievement-item animate-card">
+        <div class="ach-icon">❤️</div>
+        <div class="ach-content">
+          <h3>Crowdfunding Intern – Muskurahat Foundation</h3>
+          <p>Performed fundraising outreach, donor engagement, and remote reporting for NGO initiatives. December 2025.</p>
+        </div>
+        <span class="ach-year">2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-dark" id="education">
+    <div class="section-header">
+      <p class="section-tag">Academic Background</p>
+      <h2>Education</h2>
+    </div>
+    <div class="edu-timeline">
+      <div class="edu-item animate-card">
+        <div class="edu-year">2021 – 2025</div>
+        <div class="edu-content">
+          <h3>B.Tech – Computer Engineering</h3>
+          <p>ADYPU, Pune</p>
+          <span class="edu-grade">CGPA: 6.79 / 10</span>
+        </div>
+      </div>
+      <div class="edu-item animate-card">
+        <div class="edu-year">2022</div>
+        <div class="edu-content">
+          <h3>Diploma – Computer Engineering (MSBTE)</h3>
+          <p>D.Y. Patil, Lohegaon</p>
+          <span class="edu-grade">75%</span>
+        </div>
+      </div>
+      <div class="edu-item animate-card">
+        <div class="edu-year">2019</div>
+        <div class="edu-content">
+          <h3>SSC (10th)</h3>
+          <p>Sardar Dastur Hormazdiar High School, Pune</p>
+          <span class="edu-grade">60.80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES & DOCS -->
+  <section class="section" id="documents">
+    <div class="section-header">
+      <p class="section-tag">Verified Credentials</p>
+      <h2>Certificates & <span class="accent">Documents</span></h2>
+    </div>
+    <div class="docs-grid">
+
+      <div class="doc-card animate-card">
+        <div class="doc-preview-thumb">
+          <span class="doc-big-icon">🔬</span>
+        </div>
+        <div class="doc-info">
+          <span class="doc-type-badge">Research Paper</span>
+          <h3>JETIR – AI Fraud Detection</h3>
+          <p>AI-based fraud detection & security in doctor appointment systems · April 2025</p>
+          <div class="doc-actions">
+            <a href="research-paper.pdf" target="_blank" class="doc-btn doc-btn-view">👁 Open</a>
+            <a href="research-paper.pdf" download class="doc-btn doc-btn-dl">↓ Save</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-card animate-card">
+        <div class="doc-preview-thumb">
+          <span class="doc-big-icon">🏅</span>
+        </div>
+        <div class="doc-info">
+          <span class="doc-type-badge">Certificate</span>
+          <h3>Foundation Certificate</h3>
+          <p>QSpiders – Full Stack Java Development Training · 2025</p>
+          <div class="doc-actions">
+            <a href="foundation-certificate.pdf" target="_blank" class="doc-btn doc-btn-view">👁 Open</a>
+            <a href="foundation-certificate.pdf" download class="doc-btn doc-btn-dl">↓ Save</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-card animate-card">
+        <div class="doc-preview-thumb">
+          <span class="doc-big-icon">🎓</span>
+        </div>
+        <div class="doc-info">
+          <span class="doc-type-badge">Certificate</span>
+          <h3>Internship Certificate</h3>
+          <p>Full Stack Development Internship · QSpiders, Wakad · 2025</p>
+          <div class="doc-actions">
+            <a href="internship-certificate.pdf" target="_blank" class="doc-btn doc-btn-view">👁 Open</a>
+            <a href="internship-certificate.pdf" download class="doc-btn doc-btn-dl">↓ Save</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-card animate-card">
+        <div class="doc-preview-thumb">
+          <span class="doc-big-icon">🤖</span>
+        </div>
+        <div class="doc-info">
+          <span class="doc-type-badge">Certification</span>
+          <h3>Generative AI – Google Cloud</h3>
+          <p>Simplilearn SkillUP × Google Cloud · Code: 10069405 · April 2026</p>
+          <div class="doc-actions">
+            <a href="gen-ai-Cerificate.pdf" target="_blank" class="doc-btn doc-btn-view">👁 Verify</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Let's Connect</p>
+      <h2>Get in <span class="accent">Touch</span></h2>
+    </div>
+    <div class="contact-card animate-card">
+      <p class="contact-intro">I'm actively looking for opportunities. Whether you have a role, a project, or just want to chat — reach out!</p>
+      <div class="contact-links">
+        <a href="mailto:lokhandeshubhankar9@gmail.com" class="contact-link">
+          <span class="contact-icon">✉️</span>
+          lokhandeshubhankar9@gmail.com
+        </a>
+        <a href="https://shubhankarlokhande.github.io" target="_blank" class="contact-link">
+          <span class="contact-icon">🌐</span>
+          shubhankarlokhande.github.io
+        </a>
+        <a href="https://www.linkedin.com/in/shubhankar-lokhande-423981310/" 
+     target="_blank" class="contact-link">
+    <span class="contact-icon">💼</span>
+    Shubhankar Lokhande linkedin
+  </a>
+        <a href="tel:+919356513137" class="contact-link">
+          <span class="contact-icon">📞</span>
+          +91 9356513137
+        </a>
+      </div>
+      <a href="mailto:lokhandeshubhankar9@gmail.com" class="btn-primary btn-large">Send a Message</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Designed & built by <strong>Shubhankar Lokhande</strong> · © 2026</p>
+    <div class="footer-links">
+      <a href="https://github.com/shubhankarlokhande" target="_blank">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
